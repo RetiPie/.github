@@ -1,5 +1,3 @@
-<img src="retipie.png" width="80" alt="RetiPie logo">
-
 ## RetiPie
 
 A free mobile platform for indie games. Open the app, swipe through the feed and tap to play. Every game starts right in the feed, with no extra downloads.
